@@ -1,0 +1,22 @@
+settings:
+  log_level: INFO
+  dry_run: false
+
+tasks:
+  # Example Task 1: Backup Documents (Safe Copy)
+  # - name: "Backup Documents"
+  #   mode: "safe-one-way"
+  #   source: "~/Documents"
+  #   destination: "gdrive:Backups/Documents"
+
+  # Example Task 2: Mirror Photos (Exact Sync, deletes on remote if deleted locally)
+  # - name: "Mirror Photos"
+  #   mode: "mirror-one-way"
+  #   source: "D:/Photos"
+  #   destination: "gdrive:Photos"
+
+  # Example Task 3: Active Work (Two-Way Sync)
+  # - name: "Work Projects"
+  #   mode: "two-way"
+  #   source: "~/Work"
+  #   destination: "gdrive:Work"
